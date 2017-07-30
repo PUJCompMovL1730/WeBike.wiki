@@ -9,7 +9,10 @@ WeBike is a bike rider's best friend. Also it's an app that helps you find your 
 WeBike is being developed by the Air Group. Our great members are:
 
 ### Juan Miguel Gomez Ganem
-Github: [@Jkierem](https://github.com/Jkierem)
+
+![i.o.u. an image](profileImageUrl)
+
+__Github:__ [@Jkierem](https://github.com/Jkierem)
 
 Just a simple Systems Engineer in the making (8 semesters of hard work). Little experience on professional work. Motivated with anything to do with front-end web development and computer graphics. Also likes to learn new languages for the fun of it.
 
