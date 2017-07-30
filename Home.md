@@ -14,7 +14,7 @@ WeBike is being developed by the Air Group. Our great members are:
 
 __Github:__ [@Jkierem](https://github.com/Jkierem)
 
-Just a simple Systems Engineer in the making (8 semesters of hard work). Little experience on professional work. Motivated with anything to do with front-end web development and computer graphics. Also likes to learn new languages for the fun of it.
+Just a simple Systems Engineer in the making (8 semesters of hard work). Experience on professional front-end web development. Motivated with anything to do with front-end web development and computer graphics. Also likes to learn new languages for the fun of it.
 
 __Favorite Language:__ Javascript
 
