@@ -7,6 +7,9 @@
 ![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/useCaseWeBike2.png)
 
 
+![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Actores.png)
+
+
 # Class diagram / Diagrama de clases
 
 ![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/classDiagram/jpg/classWeBike.jpg)
