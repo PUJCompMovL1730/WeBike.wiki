@@ -6,13 +6,13 @@
 
 ![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/useCaseWeBike2.png)
 
-![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Crear indicadores.jpg)
+![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Crear%20indicadores.jpg)
 
-![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Crear y promocionar recorrido.jpg)
+![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Crear%20y%20promocionar%20recorrido.jpg)
 
-![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Mostrar publicacion.jpg)
+![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Mostrar%20publicacion.jpg)
 
-![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Crear Promocionar lugar.jpg)
+![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Crear%20Promocionar%20lugar.jpg)
 
 ![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Responderllamado.jpg)
 
@@ -28,7 +28,7 @@
 
 ![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/iniciar_sesion.PNG)
 
-![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/publicidad especial.jpg)
+![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/publicidad%20especial.jpg)
 
 ![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/registrar_usuario.PNG)
 
