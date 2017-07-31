@@ -66,7 +66,7 @@ __Proficient Languages:__
 
 __Github:__ [@lufeurac](https://github.com/lufeurac)
 
-Systems engineer student.
+Systems engineering student.
 
 __Favorite Language:__ C++
 
@@ -76,8 +76,6 @@ __Proficient Languages:__
 - Java
 - Python
 - LOLCODE
-
-
 
 ### Maria Camila Vanegas Cubillos
 
