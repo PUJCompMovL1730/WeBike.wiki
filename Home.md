@@ -14,7 +14,7 @@ WeBike is being developed by the Air Group. Our great members are:
 
 __Github:__ [@itachyy1996](https://github.com/itachyy1996)
 
-A proud Javeriana systems engineering student that loves Computer security, Networking and Java \^-^/
+A proud Javeriana systems engineering student that loves Computer security, Networking and Java \\^-^/
 
 __Favorite Language:__ Java
 
