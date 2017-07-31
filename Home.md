@@ -29,13 +29,15 @@ __Proficient Languages:__
 
 __Github:__ [@colmenaresg](https://github.com/colmenaresg)
 
-[descripcion]
+Systems Engineering student by day 🌤, frustrated artist by night 🌑. 8th semester, animal lover 🐩.
 
-__Favorite Language:__ 
+__Favorite Language:__ Java
 
 __Proficient Languages:__
  - C/C++
  - Java
+ - HTML5( HTML, CSS, JS )
+ - SQL
 
 ### Juan Miguel Gomez Ganem
 
