@@ -1,4 +1,4 @@
-# Class diagram / Diagrama de clases
+# Diagrama de clases
 
 ![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/classDiagram/jpg/classWeBike.jpg)
 
@@ -16,7 +16,7 @@
 ![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Aplicacion.PNG)
 
 
-# Use-Case / Casos de uso
+# Casos de uso
 
 ![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/useCaseWeBike.jpg)
 
@@ -49,3 +49,7 @@
 ![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/publicidad%20especial.jpg)
 
 ![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/registrar_usuario.PNG)
+
+# Presentación
+
+[Presentación en PDF](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/presentacion/PresentacionCanvas.pdf)
