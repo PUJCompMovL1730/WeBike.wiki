@@ -7,9 +7,7 @@ WeBike is a bike rider's best friend. Also it's an app that helps you find your 
 ## Who are we?
 
 WeBike is being developed by the Air Group. Our great members are:
-
- 
-
+       
 ### Carlos Camacho
 
 ![i.o.u. an image](profileImageUrl)
@@ -24,8 +22,6 @@ __Proficient Languages:__
  - C++
  - Java
 
-
-
 ### Daniela Colmenares
 
 ![i.o.u. an image](profileImageUrl)
@@ -38,8 +34,6 @@ __Favorite Language:__
 
 __Proficient Languages:__
  - C++
-
-
 
 ### Juan Miguel Gomez Ganem
 
@@ -63,9 +57,9 @@ __Proficient Languages:__
  - Haskell
  - Python
 
-
-
 ### Luis Felipe Urdaneta
+
+![i.o.u. an image](profileImageUrl)
 
 __Github:__ [@Lufeurac](https://github.com/lufeurac)
 
@@ -80,6 +74,8 @@ __Proficient Languages:__
 
 
 ### Maria Camila Vanegas Cubillos
+
+![i.o.u. an image](profileImageUrl)
 
 __Github:__ [@cavac96](https://github.com/cavac96)
 
