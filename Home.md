@@ -10,7 +10,7 @@ WeBike is being developed by the Air Group. Our great members are:
        
 ### Carlos Camacho
 
-![i.o.u. an image](profileImageUrl)
+<img src="https://avatars1.githubusercontent.com/u/20980011?v=4&s=460" width=100px height=100px alt="iou an image">
 
 __Github:__ [@itachyy1996](https://github.com/itachyy1996)
 
@@ -25,7 +25,7 @@ __Proficient Languages:__
 
 ### Daniela Colmenares
 
-![i.o.u. an image](profileImageUrl)
+<img src="https://avatars1.githubusercontent.com/u/23534048?v=4&s=460" width=100px height=100px>
 
 __Github:__ [@colmenaresg](https://github.com/colmenaresg)
 
@@ -39,7 +39,7 @@ __Proficient Languages:__
 
 ### Juan Miguel Gomez Ganem
 
-![i.o.u. an image](profileImageUrl)
+<img src="https://avatars1.githubusercontent.com/u/20081094" width=100px height=100px alt="i.o.u. an image">
 
 __Github:__ [@Jkierem](https://github.com/Jkierem)
 
@@ -62,7 +62,7 @@ __Proficient Languages:__
 
 ### Luis Felipe Urdaneta
 
-![i.o.u. an image](profileImageUrl)
+<img src="https://avatars3.githubusercontent.com/u/11398503?v=4&s=460" width=100px height=100px alt="iou an image">
 
 __Github:__ [@lufeurac](https://github.com/lufeurac)
 
@@ -79,7 +79,7 @@ __Proficient Languages:__
 
 ### Maria Camila Vanegas Cubillos
 
-![i.o.u. an image](profileImageUrl)
+<img src="https://avatars1.githubusercontent.com/u/30415074?v=4&s=460" width=100px height=100px alt="iou an image">
 
 __Github:__ [@cavac96](https://github.com/cavac96)
 
