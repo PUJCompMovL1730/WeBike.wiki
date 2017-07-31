@@ -1,3 +1,21 @@
+# Class diagram / Diagrama de clases
+
+![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/classDiagram/jpg/classWeBike.jpg)
+
+
+# Actores
+
+![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Actores.PNG)
+
+![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Usuario.PNG)
+
+![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Ciclista.PNG)
+
+![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Empresa.PNG)
+
+![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Aplicacion.PNG)
+
+
 # Use-Case / Casos de uso
 
 ![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/useCaseWeBike.jpg)
@@ -31,21 +49,3 @@
 ![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/publicidad%20especial.jpg)
 
 ![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/registrar_usuario.PNG)
-
-
-# Actores
-
-![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Actores.PNG)
-
-![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Usuario.PNG)
-
-![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Ciclista.PNG)
-
-![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Empresa.PNG)
-
-![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Aplicacion.PNG)
-
-
-# Class diagram / Diagrama de clases
-
-![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/classDiagram/jpg/classWeBike.jpg)
