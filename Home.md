@@ -63,13 +63,17 @@ __Proficient Languages:__
 
 __Github:__ [@Lufeurac](https://github.com/lufeurac)
 
-descripcion
+Systems Engineer student.
 
-__Favorite Language:__ 
+__Favorite Language: C++__ 
 
 __Proficient Languages:__
 
+- C
 - C++
+- Java
+- Python
+- LOLCODE
 
 
 
