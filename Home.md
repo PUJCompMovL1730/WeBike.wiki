@@ -12,15 +12,16 @@ WeBike is being developed by the Air Group. Our great members are:
 
 ![i.o.u. an image](profileImageUrl)
 
-__Github:__ [@Rakuray](https://github.com/rakuray)
+__Github:__ [@itachyy1996](https://github.com/itachyy1996)
 
-descrip
+A proud Javeriana systems engineering student that loves Computer security, Networking and Java \^-^/
 
 __Favorite Language:__ Java
 
 __Proficient Languages:__
- - C++
+ - C/C++
  - Java
+ - Python
 
 ### Daniela Colmenares
 
@@ -28,12 +29,13 @@ __Proficient Languages:__
 
 __Github:__ [@colmenaresg](https://github.com/colmenaresg)
 
-descrip
+[descripcion]
 
 __Favorite Language:__ 
 
 __Proficient Languages:__
- - C++
+ - C/C++
+ - Java
 
 ### Juan Miguel Gomez Ganem
 
@@ -41,18 +43,19 @@ __Proficient Languages:__
 
 __Github:__ [@Jkierem](https://github.com/Jkierem)
 
-Just a simple Systems Engineer in the making (8 semesters of hard work). Experience on professional front-end web development. Motivated with anything to do with front-end web development and computer graphics. Also likes to learn new languages for the fun of it.
+Just a simple Systems Engineer in the making (8 semesters of hard work). Experience on professional front-end web development. Motivated with anything to do with front-end web development and computer graphics. Also likes to learn new languages for the fun of it and loves videogames and game development. 😄 🎮 
 
 __Favorite Language:__ Javascript
 
 __Proficient Languages:__
- - C++
+ - C/C++
  - C#
  - Java
  - HTML5( HTML, CSS, JS )
  - React/React Native
  - JSX
  - Bash
+ - Batch/Powershell
  - SQL
  - Haskell
  - Python
@@ -61,16 +64,15 @@ __Proficient Languages:__
 
 ![i.o.u. an image](profileImageUrl)
 
-__Github:__ [@Lufeurac](https://github.com/lufeurac)
+__Github:__ [@lufeurac](https://github.com/lufeurac)
 
-Systems Engineer student.
+Systems engineer student.
 
-__Favorite Language: C++__ 
+__Favorite Language:__ C++
 
 __Proficient Languages:__
 
-- C
-- C++
+- C/C++
 - Java
 - Python
 - LOLCODE
@@ -83,10 +85,13 @@ __Proficient Languages:__
 
 __Github:__ [@cavac96](https://github.com/cavac96)
 
-descripcion
+A Systems engineer student (soon unemployed) who enjoys programming and learning different ways to do it. Likes spending time with her friends, eating pizza and playing videogames. She also likes to sleep and ... 💤 
 
-__Favorite Language:__ 
+__Favorite Languages:__ Java, C++
 
 __Proficient Languages:__
 
-- C++
+ - C/C++
+ - Java
+ - SQL
+ - HTML5( HTML, CSS, JS )
