@@ -56,5 +56,5 @@
 
 # Mock up
 
-[Mock%20up en PDF]
+[Mock up en PDF]
 (https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/Mock%20up/WeBike.pdf)
