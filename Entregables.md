@@ -53,3 +53,8 @@
 # Presentación
 
 [Presentación en PDF](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/presentacion/PresentacionCanvas.pdf)
+
+# Mock up
+
+[Presentación en PDF]
+(https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/Mock%up/WeBike.pdf)
