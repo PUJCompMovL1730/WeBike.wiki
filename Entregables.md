@@ -1,6 +1,6 @@
 # Diagrama de clases
 
-![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/classDiagram/jpg/classWeBike.jpg)
+![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/classDiagram/Class%20Model.jpg)
 
 
 # Actores
