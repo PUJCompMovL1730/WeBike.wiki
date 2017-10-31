@@ -2,21 +2,15 @@
 
 ![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/classDiagram/Class%20Model.jpg)
 
+# Diagrama de casos de uso
 
-# Actores
-
-![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Actores.PNG)
-
-![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Usuario.PNG)
-
-![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Ciclista.PNG)
-
-![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/jpg/Empresa.PNG)
+![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/useCaseDiagram/Use%20Case%20Model.jpg)
 
 # Presentación
 
-[Presentación en PDF](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/presentacion/PresentacionCanvas.pdf)
+[Presentación en PDF](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/presentacion/WeBike.pptx)
 
 # Mock up
 
-[Mock up en PDF](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/Mock%20up/WeBike.pdf)
+![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/Mock%20up/agregarusuario.png)
+![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/Mock%20up/board.png)
