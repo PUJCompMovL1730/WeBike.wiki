@@ -1,6 +1,9 @@
 # Diagrama de clases
 
-![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/classDiagram/Class%20Model.jpg)
+![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/classDiagram/cd1.gif)
+![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/classDiagram/cl2.gif)
+![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/classDiagram/cl3.gif)
+![](https://github.com/PUJCompMovL1730/WeBike/blob/master/deliverables/classDiagram/cl4.gif)
 
 # Diagrama de casos de uso
 
